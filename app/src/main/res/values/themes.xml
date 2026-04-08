@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Project9_4"
+        parent="Theme.AppCompat.Light.DarkActionBar">
+    </style>
+
+    <style name="Theme.Project9_4"
+        parent="Base.Theme.Project9_4" />
+
+</resources>
